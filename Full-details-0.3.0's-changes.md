@@ -1,4 +1,4 @@
-(If you're curious, here are the reasonings for the changes)
+(If you're curious, [here](https://github.com/chenglou/react-motion/wiki/Reasons-for-the-0.3.0-changes) are the reasonings for the changes)
 
 **1.** `Spring` is now called `Motion` and `TransitionSpring`, `TransitionMotion`.
 
