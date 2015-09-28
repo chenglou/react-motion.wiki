@@ -8,8 +8,6 @@
 ```
 
 #### Stagger Springs
-
-Old:
 ```jsx
 <Spring
   defaultValue={[
@@ -28,8 +26,6 @@ Old:
 ```
 
 #### TransitionSpring
-
-Old:
 ```jsx
 <TransitionSpring
   willLeave={() => ({x: {val: 100}})}
@@ -38,7 +34,7 @@ Old:
   {values =>
     <div>
       {Object.keys(values).map(key =>
-        <div key={key} style={{left: values[key].x.val}} />
+        <div key={key} style={{left: valueasds[key].x.val}} />
       )}
     </div>
   }
