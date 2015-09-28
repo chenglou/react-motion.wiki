@@ -7,4 +7,4 @@ First of all, thanks for upgrading! 0.3.0 is a breaking change whose goal is to:
 
 The upgrade should be pain-free; most changes are simple conversions.
 
-**[These examples and differences visualizer](https://github.com/chenglou/react-motion/wiki/v0.3.0-examples)** might be enough to illustrate the differences. If you want a more detailed list of changes, [click here](https://github.com/chenglou/react-motion/wiki/Full-details-0.3.0's-changes)
+**[These examples and differences visualizer](https://github.com/chenglou/react-motion/wiki/v0.3.0-examples)** might be enough to illustrate the differences. If you want a more detailed list of changes, [click here](https://github.com/chenglou/react-motion/wiki/Full-details-0.3.0's-changes).
