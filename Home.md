@@ -1,9 +1,3 @@
-# Gallery of third-party React-Motion demos
-
-- [react-motion-ui-pack](https://github.com/souporserious/react-motion-ui-pack) Wrapper component around React Motion for easier UI transitions
-- [react-motion-example](https://github.com/bgryszko/react-motion-example) Using TransitionSpring
-- [Kabuki-Motion](https://github.com/bishopZ/kabuki-motion) Boilerplate for Web Animators
-
 # Upgrading to React-Motion 0.3.0
 
 First of all, thanks for upgrading! 0.3.0 is a breaking change whose goal is to:
