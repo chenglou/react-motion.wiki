@@ -1,3 +1,5 @@
+**This is an old guide to upgrade from 0.2.* to 0.3.0. Please refer to the [Home page](https://github.com/chenglou/react-motion/wiki) to upgrade to the newest 0.4.0.**
+
 Definitely not mandatory reading! But if you're curious about the thought process behind these changes, here's the list of reasons that corresponds to the changes listed in the [full details page](https://github.com/chenglou/react-motion/wiki/Full-details-0.3.0's-changes).
 
 **1.** The component might do more than just spring physics in the future (we might enable decay physics!). `Motion` is a more agnostic name.

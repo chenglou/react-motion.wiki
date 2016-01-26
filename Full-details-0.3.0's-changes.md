@@ -1,3 +1,5 @@
+**This is an old guide to upgrade from 0.2.* to 0.3.0. Please refer to the [Home page](https://github.com/chenglou/react-motion/wiki) to upgrade to the newest 0.4.0.**
+
 (If you're curious, [here](https://github.com/chenglou/react-motion/wiki/Reasons-for-the-0.3.0-changes) are the reasonings for the changes)
 
 **1.** `Spring` is now called `Motion` and `TransitionSpring`, `TransitionMotion`.
