@@ -1,6 +1,7 @@
 Feel free to add yours! Would be nice to show a live demo and not just a Github link =).
 
-- [react-collapse](https://github.com/nkbt/react-collapse) Component-wrapper for collapse animation for elements with variable and dynamic height. Supports nesting.
+- [react-router-transition](https://github.com/maisano/react-router-transition) Wrapper for suing React-motion with [React-router](https://github.com/rackt/react-router).
+- [react-collapse](https://github.com/nkbt/react-collapse) Wrapper for collapse animation for elements with variable and dynamic height. Supports nesting.
 - [react-motion-ui-pack](https://github.com/souporserious/react-motion-ui-pack) Wrapper component around React Motion for easier UI transitions
 - [react-motion-example](https://github.com/bgryszko/react-motion-example) Using TransitionSpring
 - [Kabuki-Motion](https://github.com/bishopZ/kabuki-motion) Boilerplate for Web Animators
