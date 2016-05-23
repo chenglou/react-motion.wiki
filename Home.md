@@ -17,5 +17,3 @@ Before checking the list of changes, **[this visualization](https://github.com/c
 - React-Native build is now gone since RN v0.18+ uses the vanilla NPM React.
 
 - Miscellaneous perf improvements, [type friendliness](https://github.com/chenglou/react-motion/blob/783c52ad777fb4558a7561bd10d917ada9b8c58d/src/Types.js), bug fixes.  
-
-**[These examples and differences visualizer](https://github.com/chenglou/react-motion/wiki/v0.3.0-examples)** might be enough to illustrate the differences. If you want a more detailed list of changes, [click here](https://github.com/chenglou/react-motion/wiki/Full-details-0.3.0's-changes).
