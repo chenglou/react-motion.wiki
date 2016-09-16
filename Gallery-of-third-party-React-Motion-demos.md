@@ -8,3 +8,4 @@ Feel free to add yours! Would be nice to show a live demo and not just a Github 
 - [component-router](http://in-flux.github.io/component-router/example/) Component-router example with react-motion for route transitions.
 - [Server render app with react-motion](http://52.24.114.125:3000/) A simple server render app animated with react motion
 - [react-motion-menu](https://github.com/bokuweb/react-motion-menu) Motion menu component powered by React Motion.
+- [react-sortable-pane](http://bokuweb.github.io/react-sortable-pane) Sortable and resizable pane component for React.
