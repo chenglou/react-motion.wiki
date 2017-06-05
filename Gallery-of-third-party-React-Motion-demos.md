@@ -14,6 +14,6 @@ Feel free to add yours! Would be nice to show a live demo and not just a Github 
 - [data-driven-motion](https://tkh44.github.io/data-driven-motion/#/demos) Small wrapper that attempts to simplify the api of TransitionMotion
 
 ## Tutorials featuring React-Motion
-- [FroDev](https://www.youtube.com/channel/UCE7Y95L1btz6qQkfyFfYFQA) This Youtube channel has some really helpful tutorials on React Motion. It is too many to list, just for video titles with React-Motion in them.
+- [FroDev](https://www.youtube.com/channel/UCE7Y95L1btz6qQkfyFfYFQA) This Youtube channel has some really helpful tutorials on React Motion. It is too many to list. Looks for videos with "React-Motion" in the title.
 - [Kareem Mohamed- Connected animation with ReactMotion and Redux ](https://www.youtube.com/watch?v=3DNCFiIW3sU)
 - [Kareem Mohamed- Staggered animation with ReactMotion](https://www.youtube.com/watch?v=gF_Q_bEyOS0)
