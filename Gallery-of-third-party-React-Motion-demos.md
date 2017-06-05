@@ -15,8 +15,8 @@ Feel free to add yours! Would be nice to show a live demo and not just a Github 
 
 ## Tutorials featuring React-Motion
 - [FroDev](https://www.youtube.com/channel/UCE7Y95L1btz6qQkfyFfYFQA) This Youtube channel has some really helpful tutorials on React Motion. It is too many to list. Looks for videos with "React-Motion" in the title.
-- [Kareem Mohamed- Connected animation with ReactMotion and Redux ](https://www.youtube.com/watch?v=3DNCFiIW3sU)
-- [Kareem Mohamed- Staggered animation with ReactMotion](https://www.youtube.com/watch?v=gF_Q_bEyOS0)
+- [Youtube Tutorial- Connected animation with React-Motion and Redux ](https://www.youtube.com/watch?v=3DNCFiIW3sU)
+- [Youtube Tutorial- Staggered animation with React-Motion](https://www.youtube.com/watch?v=gF_Q_bEyOS0)
 
 ## Related concepts to know
-- [Functions as Child Components](https://www.youtube.com/watch?v=WE3XAt9P8Ek&t=4s) This is a very helpful video to understand the pattern React-Motion uses. From (cassiozen)[https://github.com/cassiozen/]
+- [Functions as Child Components](https://www.youtube.com/watch?v=WE3XAt9P8Ek&t=4s) This is a very helpful video to understand the pattern React-Motion uses. From [cassiozen](https://github.com/cassiozen/)
