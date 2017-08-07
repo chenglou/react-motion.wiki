@@ -5,7 +5,6 @@ Feel free to add yours! Would be nice to show a live demo and not just a Github 
 - [react-motion-ui-pack](https://github.com/souporserious/react-motion-ui-pack) Wrapper component around React Motion for easier UI transitions
 - [react-motion-example](https://github.com/bgryszko/react-motion-example) Using TransitionSpring
 - [Kabuki-Motion](https://github.com/bishopZ/kabuki-motion) Boilerplate for Web Animators
-- [component-router](http://in-flux.github.io/component-router/example/) Component-router example with react-motion for route transitions.
 - [react-motion-menu](https://github.com/bokuweb/react-motion-menu) Motion menu component powered by React Motion.
 - [react-sortable-pane](http://bokuweb.github.io/react-sortable-pane) Sortable and resizable pane component for React.
 - [react-draggable-list](https://streakyc.github.io/react-draggable-list/example/) React component for a list of draggable collapsible items.
