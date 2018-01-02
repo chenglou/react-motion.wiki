@@ -9,6 +9,7 @@ Feel free to add yours! Would be nice to show a live demo and not just a Github 
 - [react-motion-menu](https://github.com/bokuweb/react-motion-menu) Motion menu component powered by React Motion.
 - [react-sortable-pane](http://bokuweb.github.io/react-sortable-pane) Sortable and resizable pane component for React.
 - [react-draggable-list](https://streakyc.github.io/react-draggable-list/example/) React component for a list of draggable collapsible items.
+- [react-smooth-draggable-list](https://mac-s-g.github.io/react-smooth-draggable-list/demo/dist/) another draggable list
 - [react-motion-drawer](https://github.com/stoeffel/react-motion-drawer) Drawer menu component powered by React Motion.
 - [3D/VR camera animations](https://hugozap.neocities.org/x99/) Using react-motion and a-frame to animate the camera position [Source](https://github.com/hugozap/visual/blob/master/src/scenes/Spheres.js)
 - [data-driven-motion](https://tkh44.github.io/data-driven-motion/#/demos) Small wrapper that attempts to simplify the api of TransitionMotion
