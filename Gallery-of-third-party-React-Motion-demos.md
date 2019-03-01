@@ -16,7 +16,7 @@ Feel free to add yours! Would be nice to show a live demo and not just a Github 
 - [modal-example-using-portals](https://github.com/touqeerkhan11/react-portal-example) A modal example using new react16 portals, animated with react-motion
 - [solar system](https://mac-s-g.github.io/js-playground/orbit/) using react-motion to visualize planetary orbit 
 - [Manta](https://manta.life). Use `react-motion` for various animations in the app.
-- [react-router-motion-demo](https://github.com/flatlinediver/react-router-motion-demo) . [live demo](https://react-router-motion-demo.netlify.com)
+- [react-router-motion-demo](https://github.com/flatlinediver/react-router-motion-demo) Using React Motion and Styled Components to animate route changes. [live demo](https://react-router-motion-demo.netlify.com)
 
 ## Tutorials featuring React-Motion
 - [FroDev](https://www.youtube.com/channel/UCE7Y95L1btz6qQkfyFfYFQA) This Youtube channel has some really helpful tutorials on React Motion. It is too many to list. Looks for videos with "React-Motion" in the title.
