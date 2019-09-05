@@ -27,3 +27,4 @@ Is a complete rewrite using hooks.
 * `"react-bootstrap": "0.32.4"`
 * `"reflux-core": "1.0.0"`
 * `"reflux-core": "1.0.0"`
+* `"formsy-react-es6": "1.0.7"`
